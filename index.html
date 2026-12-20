@@ -1229,7 +1229,7 @@ function shareImage(){
     const file = new File([blob], `tekstwolk-${scene.id}.png`, {type:"image/png"});
     if(navigator.canShare && navigator.canShare({files:[file]})){
       try{
-        await navigator.share({files:[file], title:"Tekstwolk", text:"Kijk wat ik heb gemaakt!"});
+        await navigator.share({files:[file], title:"Tekstwolk", text:"Een stimulus voor jou!"});
         return;
       }catch(e){ /* geannuleerd of mislukt: val terug op download */ }
     }
